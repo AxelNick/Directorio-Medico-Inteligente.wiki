@@ -1,0 +1,1 @@
+Bienvenido a la documentación oficial del Sistema de Gestión de Citas Médicas. En esta Wiki encontrarás toda la Especificación de Requisitos de Software (SRS) y la arquitectura del proyecto.
