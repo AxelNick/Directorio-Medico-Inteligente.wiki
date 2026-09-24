@@ -7,7 +7,7 @@ Bienvenidos a la Wiki centralizada del proyecto (equivalente a BookStack). Este 
 * **Versión Actual:** 1.0 (Aprobado para Desarrollo)
 * **Arquitectura:** Monolítica modular (Java 21, Spring Boot, React)
 
-## 🗂️ Control de Versiones
+## Control de Versiones
 
 | Versión | Fecha | Descripción de Cambios | Autor | Revisado por |
 | :--- | :--- | :--- | :--- | :--- |
