@@ -63,3 +63,16 @@ El entorno de despliegue principal se manejará mediante Docker Compose. El back
 - **APIs Internas:** Comunicación Frontend-Backend basada en endpoints RESTful.
 - **Persistencia:** Mapeo ORM mediante Spring Data JPA e Hibernate.
 - **Integración IA:** Peticiones HTTP a la API RESTful de Inteligencia Artificial (ej. OpenAI/Gemini) procesando objetos JSON.
+
+## Corte de implementación del Integrante 1 (26/11/2026)
+
+Este corte corresponde al código `106483311b5f8a629a18fbde516f0eea07ba7a76` y añade criterios verificables a la especificación.
+
+| Requisitos | Criterio verificado |
+| --- | --- |
+| RF-MED-01, RF-MED-02 y RF-MED-03 | El registro y la edición recogen nombres y apellidos. El titular de una cuenta antigua completa ambos datos en su sesión y conserva el ID, las relaciones y su estado de CMP. El navegador puede cargar JPG, PNG y WebP de hasta 1 MiB. |
+| RF-PAC-03 y RF-PAC-04 | La búsqueda combina nombre, especialidad, ciudad, CMP y reputación, con orden, total y paginación ejecutados en PostgreSQL. El directorio solo presenta perfiles aprobados con CMP verificada e identidad completa. La ficha excluye datos de la cuenta. |
+| RF-PAC-001, RF-PAC-02 y RF-PAC-05 | La alerta local se evalúa antes del proveedor. La API solo devuelve una especialidad activa o el camino de búsqueda manual. El ensayo de extremo a extremo usa un proveedor simulado. El adaptador externo se verifica con servidor HTTP de prueba. |
+| RF-PAC-06, RF-PAC-07 y RF-MED-06 | Solo crea reseñas el paciente autenticado. Dos solicitudes simultáneas del mismo paciente hacia el mismo médico generan 201, 409 y una sola fila. El promedio y el filtro mínimo usan reseñas visibles. La ficha y la reputación reflejan la moderación confirmada. |
+
+El criterio de búsqueda de menos de dos segundos se observó en Docker local con 30 solicitudes y 1.000 coincidencias ficticias. El máximo fue 171,5 ms. El informe, los scripts reproducibles, la arquitectura y el guion de sustentación se encuentran en `docs/qa/` del repositorio de aplicación.
